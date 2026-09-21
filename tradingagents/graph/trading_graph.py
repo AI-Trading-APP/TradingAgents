@@ -138,6 +138,9 @@ class TradingAgentsGraph:
             thinking_level = self.config.get("google_thinking_level")
             if thinking_level:
                 kwargs["thinking_level"] = thinking_level
+            account_id = self.config.get("gemini_account_id")
+            if account_id:
+                kwargs["gemini_account_id"] = account_id
 
         elif provider == "openai":
             reasoning_effort = self.config.get("openai_reasoning_effort")
