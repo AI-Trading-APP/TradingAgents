@@ -21,6 +21,9 @@ DEFAULT_CONFIG = {
     # provider-specific URL here would leak (e.g. OpenAI's /v1 was previously
     # being forwarded to Gemini, producing malformed request URLs).
     "backend_url": None,
+    # Gemini/Vertex AI account routing. Leave None for automatic priority-based
+    # selection from TRADINGAGENTS_GEMINI_ACCOUNTS / GOOGLE_CLOUD_PROJECT.
+    "gemini_account_id": None,
     # Provider-specific thinking configuration
     "google_thinking_level": None,      # "high", "minimal", etc.
     "openai_reasoning_effort": None,    # "medium", "high", "low"
